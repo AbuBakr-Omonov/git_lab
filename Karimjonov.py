@@ -1,0 +1,1 @@
+print("Karimjonovpy fayli ishga tushdi")
